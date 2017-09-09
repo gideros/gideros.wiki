@@ -10,3 +10,7 @@ Welcome to the Gideros wiki!
 6. [File system](http://docs.giderosmobile.com/file_system.html)
 7. [Automatic image resolution](http://docs.giderosmobile.com/automatic_image_resolution.html)
 8. [Automatic screen scaling](http://docs.giderosmobile.com/automatic_screen_scaling.html)
+
+-------------
+
+- [Building from source](Building-from-source)
