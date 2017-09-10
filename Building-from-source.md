@@ -11,3 +11,4 @@ On Mac, you can build for Mac desktop, iOS, Android and HTML5.
 For extending Gideros functionality with native plugins, the following getting started guide should help:
 
 [3. Creating Plugins](Creating-Plugins)
+[4. Compiling Plugins](Compiling-Plugins)
