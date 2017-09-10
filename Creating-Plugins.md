@@ -74,7 +74,7 @@ Create subfolder ../Android/jni
 
 Create subfolder ../Android/src/com/giderosmobile/android/plugins/exampleplugin/ 
  
-##### Contents of file ../Android/jni/gexampleplugin.cpp :
+#### Contents of file ../Android/jni/gexampleplugin.cpp :
 
 Explanation of bottom of the file : 
 
