@@ -14,3 +14,4 @@ Welcome to the Gideros wiki!
 -------------
 
 - [Building from source](Building-from-source)
+- [Creating plugins](Creating-Plugins)
