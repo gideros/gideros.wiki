@@ -7,3 +7,7 @@ Welcome, potential contributors and other interested parties. If you'd like to b
 On Windows, you can build for Windows desktop, Windows RT/Phone, Android and HTML5.
 
 On Mac, you can build for Mac desktop, iOS, Android and HTML5.
+
+For extending Gideros functionality with native plugins, the following getting started guide should help:
+
+[3. Creating Plugins](Creating-Plugins)
