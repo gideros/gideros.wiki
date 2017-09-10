@@ -13,3 +13,5 @@ For extending Gideros functionality with native plugins, the following getting s
 [3. Creating Plugins](Creating-Plugins)
 
 [4. Compiling Plugins](Compiling-Plugins)
+
+[5. Exporting Plugins](Exporting-Plugins)
