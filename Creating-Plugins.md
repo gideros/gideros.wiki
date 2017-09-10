@@ -66,7 +66,7 @@ Content of file ..source/common/examplepluginbinder.h :
 
 ### 3.3 Platform specific files
 
-#### 3.3.1 Android (Sur PC) : 
+#### 3.3.1 Android (On PC) : 
 
 Create subfolder gideros/plugins/exampleplugin/source/Android 
 
