@@ -3,7 +3,7 @@
 
 ### 2.1 Compilation on PC :
 
-Open MSYS2 shell (msys2_shell.cmd). Standard compilation is 32 bit so use a 32 bit shell if using pacman installed make to match the bitness of the QScintilla build.
+Open MSYS2 shell (msys2_shell.cmd). Standard compilation is 32 bit so use a 32 bit shell if using pacman installed make to match the bitness of the QScintilla build. Make sure you have installed the necessary build tools in MSYS2 using pacman, as detailed in [Requirements](Requirements).
 
 Navigate to gideros folder 
  
