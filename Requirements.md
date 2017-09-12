@@ -28,7 +28,7 @@ pacman –S git
 pacman –S base-devel
 ```
 
-##### 1.5 Install QT 
+#### 1.5 Install QT 
     https://www.qt.io/download-open-source/
 
 When installing, expand the tree view and ensure you are installing the MinGW child option of the Qt 
@@ -92,7 +92,12 @@ make
 make install 
 ```
 
-#### 1.7 Install Git 
+#### 1.7 Install emscripten
+    http://kripken.github.io/emscripten-site/
+
+You need this is you want to build for HTML5.
+
+#### 1.8 Install Git 
     http://git-scm.com/downloads 
     
 (PC) Double click on the downloaded file. 
@@ -107,9 +112,9 @@ git config –global user.name "your git login"
 git config –global user.email "your git email"
 ```
 
-#### 1.8 Install Gideros
+#### 1.9 Install Gideros
 
-##### 1.8.1 Fetch gideros source code 
+##### 1.9.1 Fetch gideros source code 
 (PC) open git-bash console 
 
 (MAC) open a terminal
@@ -118,7 +123,7 @@ Navigate to the folder where you into to work.
 
     git clone https://github.com/gideros/gideros 
  
-##### 1.8.2 Configure scripts 
+##### 1.9.2 Configure scripts 
 Make a copy of the file gideros/scripts/Makefile.def.example, rename it into Makefile.def and update the file copy according to your installation. Ensure that the QT\_ARCH and QT_TOOLSARCH paths are formatted correctly according to your Qt install directory structure (see below that they are named differently by Qt).
 
 **Example**: 
@@ -148,7 +153,7 @@ MSBUILD="/c/Program Files (x86)/MSBuild/14.0/Bin/MSbuild.exe"
 
 For html5:
 ```bash
-EMSDK_PREFIX=cmd //c 
+EMSDK_PREFIX=cmd /c/emscripten
 CRUNCHME=crunchme-win32.exe
 ```
 
