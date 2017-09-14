@@ -1,20 +1,12 @@
-If you want to develop and build great apps with Gideros, please continue to the....
+If you want to develop and build great apps and games with Gideros, please continue to the....
 
-[Main Site](http://giderosmobile.com/)
----
+#[Main Site](http://giderosmobile.com/)
 
-**Table of Contents**
-
-1. [Getting started](http://docs.giderosmobile.com/)
-2. [Deployment to device](http://docs.giderosmobile.com/deployment.html)
-3. [Links to official docs](Links-to-official-docs)
-4. [Classes in Gideros](http://docs.giderosmobile.com/classes_in_gideros.html)
-5. [Event system](http://docs.giderosmobile.com/events.htm)
-6. [File system](http://docs.giderosmobile.com/file_system.html)
-7. [Automatic image resolution](http://docs.giderosmobile.com/automatic_image_resolution.html)
-8. [Automatic screen scaling](http://docs.giderosmobile.com/automatic_screen_scaling.html)
+.... where you can download Gideros, read the intro [docs](http://docs.giderosmobile.com/), browse the extensive [APIs](http://docs.giderosmobile.com/reference/) and ask any questions you may have in the friendly [forum](http://giderosmobile.com/forum/)!
 
 -------------
+
+If you want to contribute to or just play with the completely open source core, or if you want to develop plugins in C/C++/Java/Obj-C/Swift then please explore!
 
 - [Building from source](Building-from-source)
 - [Creating plugins](Creating-Plugins)
