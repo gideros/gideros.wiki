@@ -9,19 +9,11 @@ Navigate to gideros folder
  
 #### 2.1.1 Build QT tools : 
 ```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid qtapp.install
-```
-or with pacman installed make: 
-```bash
 make –f scripts/Makefile.gid qtapp.install
 ```
 = files GiderosStudio.exe, GiderosPlayer.exe, GiderosTexturePacker.exe (…) in Build.Win folder 
 
 #### 2.1.2 Android: 
-```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid android.install 
-```
-or with pacman installed make: 
 ```bash
 make –f scripts/Makefile.gid android.install 
 ```
@@ -34,19 +26,12 @@ make –f scripts/Makefile.gid android.install
  Open the solution, gideros/winRT_example/giderosgame.sln in Visual Studio. Check that the SQLite version for Windows and Windows Phone is up to date. Save and close the solution. 
 
 ```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid winrt.install 
-```
-or with pacman installed make: 
-```bash
 make –f scripts/Makefile.gid winrt.install 
 ```
 = file _bundle.appxupload in folder Build.Win/Players/WinRT 
 
 #### 2.1.4 win32: 
-```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid win32.install 
-```
-or with pacman installed make:  
+ 
 ```bash
 make –f scripts/Makefile.gid win32.install 
 ```
@@ -54,19 +39,11 @@ make –f scripts/Makefile.gid win32.install
  
 #### 2.1.5 html5: TODO: verify
 ```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid html5.install 
-```
-or with pacman installed make:
-```bash
 make –f scripts/Makefile.gid html5.install
 ```
 = files in folder 
 
 #### 2.1.6 Plugins: 
-```bash
-/c/QTX.x/Tools/mingwZ_z/bin/mingw32-make –f scripts/Makefile.gid bundle.win 
-```
-or with pacman installed make: 
 ```bash
 make –f scripts/Makefile.gid bundle.win 
 ```
