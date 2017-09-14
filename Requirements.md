@@ -1,10 +1,17 @@
 1 REQUIREMENTS
 ---
 
-#### 1.1 (PC) Install Android Studio and NDK 
+#### 1.1 (PC) Android requirements 
+
+##### 1.1.2 Install Android Studio and NDK 
 
 	https://developer.android.com/studio/index.html
-    https://developer.android.com/ndk/downloads/index.html 
+    https://developer.android.com/ndk/downloads/older_releases.html
+
+Recommended NDK is 14b
+
+##### 1.1.2 Install Ant
+    https://ant.apache.org/
 
 #### 1.2 (PC) Install Visual Studio
     https://www.visualstudio.com/downloads/
@@ -32,7 +39,9 @@ pacman –S base-devel
     https://www.qt.io/download-open-source/
 
 When installing, expand the tree view and ensure you are installing the MinGW child option of the Qt 
-version checkbox, as well as the MinGW option in the Tools section. 
+version checkbox, as well as the MinGW option in the Tools section.
+
+Recommended version 5.9.1 with MinGW 5.3
 
 Double click on the downloaded file and follow instructions.   
 (MAC) Move the created folder into your user account folder 
@@ -66,19 +75,11 @@ See https://github.com/opencor/opencor/commit/70f3944e36b8b95b3ad92106aeae2f511b
 
 
 ##### With the command line, go to Q4Qt5 subfolder of QScintilla : 
-Assuming X.x is your QT version, do the following : 
-
 On PC :
 
-Y_y corresponds to the MinGW version that was installed with QT (QTX.x/X.x/mingwY_y). 
+Open Qt command prompt (called (eg) Qt 5.9.1 for Desktop). This command prompt just sets environment variables, allowing direct running of tools installed with Qt.
 
-Open QT shell from here, (Y_y) being the MinGW version of your QT installation:
-
-C:\Users\...\AppData\Roaming\Microsoft\Windows\StartMenu\Programs\Qt\X.x\MinGWY_y (32-bit) 
-
-(If needed, check the path in QTX.x/X.x/mingwY_y/bin/qtenv2.bat) 
-
-Navigate to Qt4Qt5 subfolder from QScintilla with ‘cd’ command, then type :
+Navigate to QScintilla's Qt4Qt5 subfolder with ‘cd’ command, then type :
 ```bash
 qmake qscintilla.pro 
 mingw32-make 
@@ -86,6 +87,8 @@ mingw32-make install
 ```
 
 On Mac:
+Assuming X.x is your QT version, do the following : 
+
 ```bash
 ~/Qt/X.x/clang_64/bin/qmake qscintilla.pro 
 make 
@@ -130,19 +133,24 @@ Make a copy of the file gideros/scripts/Makefile.def.example, rename it into Mak
 
 On PC:
 ```bash
-QTBASEDIR=/c/Applications/QT/QT58
-QT_ARCH=mingw53_32        
-QT_TOOLSARCH=mingw530_32 
-QT5ICUVER=54 #Deprecated stuff 
-QTVER=5.8
+QTBASEDIR=/c/Qt
+QT_ARCH=mingw53_32
+QT_TOOLSARCH=mingw530_32
+QTVER=5.9.1
+QT5ICUVER=59
 ```
 
 For Android:
 ```bash
-NDKBUILD=cmd //c /c/Applications/ANDROID_NDK/android-ndk-r10e/ndk-build.cmd 
-JAVA_HOME=C:/Program\ Files/Java/jdk1.8.0_92 
-ANT_HOME=C:/Applications/APACHE_ANT/apache-ant-1.9.7 
-ANDROID_HOME=C:/Applications/ANDROID_SDK/android-sdk 
+# on Windows, also add this to PATH
+NDK_HOME=/c/android/android-ndk-r14b
+
+NDKBUILD=cmd //c /c/android/android-ndk-r14b/ndk-build.cmd
+
+# remember to escape disallowed characters, or wrap in quotes
+JAVA_HOME=/c/Program\ Files\ \(x86\)/Java/jdk1.8.0_144
+ANT_HOME=/c/apache-ant-1.10.1
+ANDROID_HOME=C:/SDKs/Android/Sdk 
 ```
 
 For WinRT:
