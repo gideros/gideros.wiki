@@ -3,8 +3,7 @@ After compilation, the plugin appears in the list of plugins available to export
 
 X.x corresponds to your version of QT ! 
 
-On PC : Open the console msys2_shell.cmd (cd to the folder, « gideros »). Z_z corresponds to the mingw version installed with Qt, in the Tools section (QTX.x/Tools/mingwZ_z) 
-
+On PC : Open the console msys2_shell.cmd (cd to the folder, « gideros »).
 On MAC : Open a Terminal (cd to the folder « gideros ») 
 
 ### 4.1 Android (On PC)
