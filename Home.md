@@ -1,4 +1,7 @@
-Welcome to the Gideros wiki!
+If you want to develop and build great apps with Gideros, please continue to the....
+
+[Main Site](http://giderosmobile.com/)
+---
 
 **Table of Contents**
 
