@@ -1,6 +1,6 @@
 If you want to develop and build great apps and games with Gideros, please continue to the....
 
-# [Main Site](http://giderosmobile.com/)
+## [Main Site](http://giderosmobile.com/)
 
 .... where you can download Gideros, read the intro [docs](http://docs.giderosmobile.com/), browse the extensive [APIs](http://docs.giderosmobile.com/reference/) and ask any questions you may have in the friendly [forum](http://giderosmobile.com/forum/)!
 
