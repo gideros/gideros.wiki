@@ -3,7 +3,7 @@
 
 #### 1.1 (PC) Android requirements 
 
-##### 1.1.2 Install Android Studio and NDK 
+##### 1.1.1 Install Android Studio and NDK 
 
 	https://developer.android.com/studio/index.html
     https://developer.android.com/ndk/downloads/older_releases.html
