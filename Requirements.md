@@ -106,7 +106,7 @@ emsdk install <PACKAGE>
 emsdk update <PACKAGE>
 emsdk activate <PACKAGE>
 ```
-(PC) Make sure the environment variable EM_CONFIG is set to the location of your emscripten config file. Update Makefile.def (see section 1.9.2) with exact names/paths of packages.
+(PC) Make sure the environment variable EM_CONFIG is set to the location of your emscripten config file.
 
 (MAC) run ./emsdk_env to set environment variables
 
@@ -142,7 +142,8 @@ Make a copy of the file gideros/scripts/Makefile.def.example, rename it into Mak
 
 **Example**: 
 
-On PC:
+### On PC:
+For IDE and local Player:
 ```bash
 QTBASEDIR=/c/Qt
 QT_ARCH=mingw53_32
@@ -172,14 +173,7 @@ MSBUILD="/c/Program Files (x86)/MSBuild/14.0/Bin/MSbuild.exe"
 
 For html5:
 ```bash
-EMSDK_PREFIX=cmd /c/emscripten
-CRUNCHME=crunchme-win32.exe
-```
-(html5 when compiling on Windows from msys (ie these build instructions))...
-```bash
-EMSDK=/c/emsdkwin
-EMSDKPATH=$(EMSDK):$(EMSDK)/clang/e1.35.0_64bit:$(EMSDK)/node/4.1.1_64bit/bin:$(EMSDK)/python/2.7.5.3_64bit:$(EMSDK)/emscripten/1.35.0
-EMSDK_PREFIX=PATH=$(EMSDKPATH):$$$$PATH cmd //c
+EMSDK_PREFIX=cmd c// /c/emsdkwin/emscripten/emcc
 CRUNCHME=crunchme-win32.exe
 ```
 
