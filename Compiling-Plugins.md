@@ -30,7 +30,7 @@ make –f scripts/Makefile.gid nomDuPlugin.winrtplugin.install
 
 Go to EXPORTING winRT plugin 
 
-### 4.3 Plugin iOS (Sur MAC) 
+### 4.3 Plugin iOS (On MAC) 
 ```bash
 make –f scripts/Makefile.gid nomDuPlugin.iosplugin 
 ```
