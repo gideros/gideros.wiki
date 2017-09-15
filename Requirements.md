@@ -101,11 +101,11 @@ make install
 You need this is you want to build for HTML5.
 
 Using emsdk, install packages clang, node, python and emscripten.
-'''bash
+```bash
 emsdk install <PACKAGE>
 emsdk update <PACKAGE>
 emsdk activate <PACKAGE>
-'''
+```
 (PC) Make sure the environment variable EM_CONFIG is set to the location of your emscripten config file. Update Makefile.def (see section 1.9.2) with exact names/paths of packages.
 
 (MAC) run ./emsdk_env to set environment variables
