@@ -164,6 +164,14 @@ For html5:
 EMSDK_PREFIX=cmd /c/emscripten
 CRUNCHME=crunchme-win32.exe
 ```
+Compiling on Windows from msys (which is used in these build instructions)...
+```bash
+EMSDK=/c/emsdkwin
+EMSDKPATH=$(EMSDK):$(EMSDK)/clang/e1.35.0_64bit:$(EMSDK)/node/4.1.1_64bit/bin:$(EMSDK)/python/2.7.5.3_64bit:$(EMSDK)/emscripten/1.35.0
+#EMSDKPATH=$(EMSDK):$(EMSDK_CONFIG):$(EMSDK)/clang/e1.35.0_64bit:$(EMSDK)/node/4.1.1_64bit/bin:$(EMSDK)/python/2.7.5.3_64bit:$(EMSDK)/emscripten/1.35.0
+EMSDK_PREFIX=PATH=$(EMSDKPATH):$$$$PATH cmd //c
+CRUNCHME=crunchme-win32.exe
+```
 
 On MAC: 
 ```bash
