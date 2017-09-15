@@ -100,7 +100,7 @@ make install
 
 You need this is you want to build for HTML5.
 
-Using emsdk, install packages clang, node, python and emscripten.
+Using emsdk, install packages sdk, clang, node, python and emscripten.
 ```bash
 emsdk install <PACKAGE>
 emsdk update <PACKAGE>
