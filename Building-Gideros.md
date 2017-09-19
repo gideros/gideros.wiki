@@ -35,26 +35,21 @@ make –f scripts/Makefile.gid winrt.install
 ```bash
 make –f scripts/Makefile.gid win32.install 
 ```
-= files in folder TODO: what folders?
+= files in folder Build.Win/Templates/win32 
  
-#### 2.1.5 html5: TODO: verify
+#### 2.1.5 Html5:
 ```bash
 make –f scripts/Makefile.gid html5.install
 ```
-= files in folder 
+= files in folders Build.Win//Players/Html5 and Build.Win/Templates/Html5
 
 #### 2.1.6 Plugins: 
 ```bash
 make –f scripts/Makefile.gid bundle.win 
 ```
-Temporary errors to be fixed :  
-
-    A symbolic link could not be created to « Versions/Current/GoogleMobileAds
-    A symbolic link could not be created to « Versions/Current/Headers 
-
 = folder bin and file gplugin in folder Build.Win/All Plugins 
 
-### 2.2 Compilation on Mac : 
+### 2.2 Compilation on Mac :  TODO
 Open Terminal.  
 
 cd to the folder « gideros » 
