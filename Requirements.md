@@ -16,6 +16,12 @@ Recommended NDK is 14b
 #### 1.2 (PC) Install Visual Studio
     https://www.visualstudio.com/downloads/
 
+Install [Win 8.1 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-1-sdk)
+
+Install [Microsoft Advertising SDK for Windows and Windows Phone 8.x ](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDKforWindowsandWindowsPhone8x)
+
+Ensure that you have MSBuild v12 or v14 installed (building with the makefile will fail with an incorrect version).
+
 #### 1.3 (MAC) Install Xcode 
     https://itunes.apple.com/fr/app/xcode/id497799835?mt=12
 
