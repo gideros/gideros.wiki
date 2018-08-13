@@ -132,9 +132,15 @@ git config –global user.name "your git login"
 git config –global user.email "your git email"
 ```
 
-#### 1.9 Install Gideros
+#### 1.9 Install Steam SDK
+    https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk.zip
 
-##### 1.9.1 Fetch gideros source code 
+This is necessary for the Steam plugin. Once you have it installed, create an environment variable called `STEAMSDK` that points to the directory you unzipped the SDK to. 
+
+
+#### 1.10 Install Gideros
+
+##### 1.10.1 Fetch gideros source code 
 (PC) open git-bash console 
 
 (MAC) open a terminal
@@ -143,7 +149,7 @@ Navigate to the folder where you into to work.
 
     git clone https://github.com/gideros/gideros 
  
-##### 1.9.2 Configure scripts 
+##### 1.10.2 Configure scripts 
 Make a copy of the file gideros/scripts/Makefile.def.example, rename it into Makefile.def and update the file copy according to your installation. Ensure that the QT\_ARCH and QT_TOOLSARCH paths are formatted correctly according to your Qt install directory structure (see below that they are named differently by Qt).
 
 **Example**: 
