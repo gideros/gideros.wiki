@@ -6,38 +6,48 @@ X.x corresponds to your version of QT !
 On PC : Open the console msys2_shell.cmd (cd to the folder, « gideros »).
 On MAC : Open a Terminal (cd to the folder « gideros ») 
 
-### 4.1 Android (On PC)
+### 4.1 Qt plugin (On PC)
 ```bash
-make –f scripts/Makefile.gid nomDuPlugin.androidplugin 
+make –f scripts/Makefile.gid nameOfPlugin.qtplugin 
 ```
 Then :  
  ```bash
- make –f scripts/Makefile.gid nomDuPlugin.androidplugin.install
+ make –f scripts/Makefile.gid nameOfPlugin.qtplugin.install
  ```
-= bin folder and file gplugin in folder Buid.Win/All Plugins/nomDuPlugin/ 
+= bin folder and file gplugin in folder Buid.Win/All Plugins/nameOfPlugin/ 
+
+### 4.2 Android (On PC)
+```bash
+make –f scripts/Makefile.gid nameOfPlugin.androidplugin 
+```
+Then :  
+ ```bash
+ make –f scripts/Makefile.gid nameOfPlugin.androidplugin.install
+ ```
+= bin folder and file gplugin in folder Buid.Win/All Plugins/nameOfPlugin/ 
 
 Go to EXPORTING Android plugin
 
-### 4.2 winRT (On PC) 
+### 4.3 winRT (On PC) 
  ```bash
- make –f scripts/Makefile.gid nomDuPlugin.winrtplugin 
+ make –f scripts/Makefile.gid nameOfPlugin.winrtplugin 
  ```
 Then : 
 ```bash
-make –f scripts/Makefile.gid nomDuPlugin.winrtplugin.install 
+make –f scripts/Makefile.gid nameOfPlugin.winrtplugin.install 
 ```
-= bin folder and file gplugin in folder Buid.Win/All Plugins/nomDuPlugin/ 
+= bin folder and file gplugin in folder Buid.Win/All Plugins/nameOfPlugin/ 
 
 Go to EXPORTING winRT plugin 
 
-### 4.3 Plugin iOS (On MAC) 
+### 4.4 Plugin iOS (On MAC) 
 ```bash
-make –f scripts/Makefile.gid nomDuPlugin.iosplugin 
+make –f scripts/Makefile.gid nameOfPlugin.iosplugin 
 ```
 Then : 
 ```bash
-make –f scripts/Makefile.gid nomDuPlugin.iosplugin.install
+make –f scripts/Makefile.gid nameOfPlugin.iosplugin.install
 ```
-= bin folder and file gplugin in folder Buid.Mac/All Plugins/nomDuPlugin/ 
+= bin folder and file gplugin in folder Buid.Mac/All Plugins/nameOfPlugin/ 
 
 Go to EXPORTING iOS plugin 
