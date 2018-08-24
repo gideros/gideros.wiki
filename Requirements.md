@@ -64,7 +64,7 @@ For Android:
 # on Windows, also add this to PATH
 NDK_HOME=/c/android/android-ndk-r17b
 
-NDKBUILD=cmd //c /c/android/android-ndk-r14b/ndk-build.cmd
+NDKBUILD=cmd //c /c/android/android-ndk-r17b/ndk-build.cmd
 
 # remember to escape disallowed characters, or wrap in quotes
 JAVA_HOME=/c/Program\ Files\ \(x86\)/Java/jdk1.8.0_144
