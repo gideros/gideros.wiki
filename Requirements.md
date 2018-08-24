@@ -47,7 +47,7 @@ install directory structure (see below that they are named differently by Qt).
 
 **Example**: 
 
-### On PC:
+#### On PC:
 For Qt:
 ```bash
 QTBASEDIR=/c/Qt
