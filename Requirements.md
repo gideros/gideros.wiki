@@ -8,7 +8,7 @@
 	https://developer.android.com/studio/index.html
     https://developer.android.com/ndk/downloads/older_releases.html
 
-Recommended NDK is 14b
+Recommended NDK is 17b
 
 ##### 1.1.2 Install Ant
     https://ant.apache.org/
