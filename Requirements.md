@@ -62,7 +62,7 @@ QT5ICUVER=59
 For Android:
 ```bash
 # on Windows, also add this to PATH
-NDK_HOME=/c/android/android-ndk-r14b
+NDK_HOME=/c/android/android-ndk-r17b
 
 NDKBUILD=cmd //c /c/android/android-ndk-r14b/ndk-build.cmd
 
