@@ -80,7 +80,9 @@ MSBUILD="/c/Program Files (x86)/MSBuild/14.0/Bin/MSbuild.exe"
 
 For html5:
 ```bash
-EMSDK_PREFIX=cmd c// /c/emsdkwin/emscripten/emcc
+EMSDK=/c/emsdkwin
+EMSDKPATH=$(EMSDK):$(EMSDK)/clang/e1.35.0_64bit:$(EMSDK)/node/4.1.1_64bit/bin:$(EMSDK)/python/2.7.5.3_64bit:$(EMSDK)/emscripten/1.35.0
+EMSDK_PREFIX=PATH=$(EMSDKPATH):$$$$PATH cmd //c
 CRUNCHME=crunchme-win32.exe
 ```
 
