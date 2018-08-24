@@ -12,6 +12,7 @@ Recommended version 5.9.1 with MinGW 5.3
 Double click on the downloaded file and follow instructions.   
 (MAC) Move the created folder into your user account folder 
 
+------
 
 #### 1.2 (PC) Install console MSYS2 
     https://msys2.github.io/ 
@@ -28,6 +29,7 @@ pacman –S zip
 pacman –S git
 pacman –S base-devel
 ```
+------
 
 #### 1.3 Install Gideros
 
@@ -89,6 +91,7 @@ QT_TOOLSARCH=clang_64
 QTVER=5.8 
 QT5ICUVER=54 #deprecated stuff 
 ```
+------
 
 #### 1.4 (PC) Android requirements 
 
@@ -103,6 +106,7 @@ Recommended NDK is 17b (the x86_64 version)
 ##### 1.4.2 Install Ant
     https://ant.apache.org/
 
+------
 
 #### 1.5 (PC) Install Visual Studio
     https://www.visualstudio.com/downloads/
@@ -113,10 +117,12 @@ Install [Microsoft Advertising SDK for Windows and Windows Phone 8.x ](https://m
 
 Ensure that you have MSBuild v12 or v14 installed (building with the makefile will fail with an incorrect version).
 
+------
 
 #### 1.6 (MAC) Install Xcode 
     https://itunes.apple.com/fr/app/xcode/id497799835?mt=12
 
+------
 
 #### 1.7 Install QScintilla 
     https://www.riverbankcomputing.com/software/qscintilla/download 
@@ -165,6 +171,8 @@ make
 make install 
 ```
 
+------
+
 #### 1.8 Install emscripten
     http://kripken.github.io/emscripten-site/
 
@@ -180,6 +188,7 @@ emsdk activate <PACKAGE>
 
 (MAC) run ./emsdk_env to set environment variables
 
+------
 
 #### 1.9 Install Git 
     http://git-scm.com/downloads 
@@ -195,6 +204,8 @@ emsdk activate <PACKAGE>
 git config –global user.name "your git login" 
 git config –global user.email "your git email"
 ```
+
+------
 
 #### 1.10 Install Steam SDK
     https://partner.steamgames.com/?goto=%2Fdownloads%2Fsteamworks_sdk.zip
